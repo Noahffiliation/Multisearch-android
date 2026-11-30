@@ -51,7 +51,7 @@ spotless {
                 exclude(commonExcludes)
             },
         )
-        ktlint()
+        ktlint(libs.versions.ktlint.get())
     }
     kotlinGradle {
         target(
@@ -60,7 +60,7 @@ spotless {
                 exclude(commonExcludes)
             },
         )
-        ktlint()
+        ktlint(libs.versions.ktlint.get())
     }
     format("misc") {
         target(
