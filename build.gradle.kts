@@ -1,8 +1,4 @@
 buildscript {
-    repositories {
-        google()
-        mavenCentral()
-    }
     configurations.all {
         resolutionStrategy {
             force(libs.protobuf.java)
