@@ -34,7 +34,7 @@ jobs:
       contents: read
       packages: write
       security-events: write
-    uses: Noahffiliation/.github/.github/workflows/reusable-android-ci.yml@8c35bf642204805656c920dacf5b977361c655d0
+    uses: Noahffiliation/.github/.github/workflows/reusable-android-ci.yml@1e348efbb4c7ce8498c493c821e73f47e90cebfc
     with:
       java-version: "21"
     secrets:
